@@ -194,6 +194,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Call to Arms - Gates of Hell · Updated 2026-12-31 · Shared under the MIT License*
+*Call to Arms - Gates of Hell · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- updated 2026-12-31 -->
+<!-- updated 2027-01-01 -->
